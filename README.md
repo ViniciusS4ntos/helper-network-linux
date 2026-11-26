@@ -1,5 +1,7 @@
 # Linux Monitoring & Audit Scripts (Python)
 
+[PT-BR](README-pt-br.md)
+
 A set of three standalone Python scripts (using only the Python standard library, with no external dependencies) to inspect processes, ports, logs, and network traffic on Linux.
 
 ## What each script does
